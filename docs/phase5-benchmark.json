@@ -1,0 +1,1000 @@
+{
+  "compiler": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "hardware": {
+    "available_ram_bytes": 1588707328,
+    "cpu": "AMD Ryzen 5 4600H with Radeon Graphics         ",
+    "installed_ram_bytes": 8589934592,
+    "logical_processors": 12,
+    "os": "Microsoft Windows NT 10.0.26300.0"
+  },
+  "measured_at_unix_ms": 1796997894303,
+  "method": "Windows working set/private bytes and GetProcessTimes. CPU percent is relative to one logical core. Desktop includes the native test harness. Shells are host-reported root shell PIDs; descendants/conhost excluded. GPU is sampled with Windows GPU Engine PDH counters during output; hidden surfaces may be unscheduled. Startup includes host, GPU and shells. Live restore reattaches sessions and verifies original PIDs. Disk restore starts a new owned host from flushed checkpoints, waits for fresh shells to be running and historical markers to appear; it is not an OS reboot. Single run, not a statistical performance guarantee.",
+  "profile": "dev / unoptimized + debuginfo",
+  "results": [
+    {
+      "active_cpu_percent_one_core": {
+        "desktop": 57.27303755528298,
+        "host": 82.10824853058269,
+        "shells": 16.21891328999164
+      },
+      "active_processes": {
+        "desktop": {
+          "cpu_ms": 3093.75,
+          "pid": 8084,
+          "private_bytes": 304033792,
+          "working_set_bytes": 321052672
+        },
+        "host": {
+          "cpu_ms": 2625.0,
+          "pid": 24400,
+          "private_bytes": 54804480,
+          "working_set_bytes": 58220544
+        },
+        "shells": [
+          {
+            "cpu_ms": 515.625,
+            "pid": 23064,
+            "private_bytes": 7843840,
+            "working_set_bytes": 8167424
+          }
+        ]
+      },
+      "disk_first_frame_ms": 1212.9963,
+      "disk_restore_ms": 1396.7177,
+      "disk_restored_processes": {
+        "desktop": {
+          "cpu_ms": 5140.625,
+          "pid": 8084,
+          "private_bytes": 426201088,
+          "working_set_bytes": 448700416
+        },
+        "host": {
+          "cpu_ms": 546.875,
+          "pid": 5188,
+          "private_bytes": 55332864,
+          "working_set_bytes": 60510208
+        },
+        "shells": [
+          {
+            "cpu_ms": 46.875,
+            "pid": 21580,
+            "private_bytes": 7368704,
+            "working_set_bytes": 8028160
+          }
+        ]
+      },
+      "gpu": {
+        "method": "Sum of per-process engine percentages, mean of two samples",
+        "percent": 0
+      },
+      "gpu_adapter": "AdapterInfo { name: \"AMD Radeon(TM) Graphics\", vendor: 4098, device: 5686, device_type: IntegratedGpu, driver: \"AMD proprietary driver\", driver_info: \"22.20.14\", backend: Vulkan }",
+      "idle_cpu_percent_one_core": {
+        "desktop": 1.5585513581823331,
+        "host": 0.519517119394111,
+        "shells": 0.0
+      },
+      "idle_processes": {
+        "desktop": {
+          "cpu_ms": 1328.125,
+          "pid": 8084,
+          "private_bytes": 278704128,
+          "working_set_bytes": 296108032
+        },
+        "host": {
+          "cpu_ms": 93.75,
+          "pid": 24400,
+          "private_bytes": 8007680,
+          "working_set_bytes": 15228928
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 23064,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8126464
+          }
+        ]
+      },
+      "last_first_frame_ms": 1212.9963,
+      "live_first_frame_ms": 1838.4149,
+      "live_restore_ms": 1998.2706,
+      "output_seconds": 3.0828206,
+      "payload_bytes": 330000,
+      "payload_bytes_per_second": 107044.82771394483,
+      "sessions": 1,
+      "startup_first_frame_ms": 2427.0962,
+      "startup_ms": 2498.9309,
+      "storage": {
+        "archives_bytes": 0,
+        "database_bytes": 148136,
+        "other_bytes": 868,
+        "sessions_bytes": 1206738,
+        "skipped_links": 0,
+        "total_bytes": 1355742
+      }
+    },
+    {
+      "active_cpu_percent_one_core": {
+        "desktop": 60.94743860949453,
+        "host": 119.00512797457338,
+        "shells": 51.49007744595228
+      },
+      "active_processes": {
+        "desktop": {
+          "cpu_ms": 9640.625,
+          "pid": 8084,
+          "private_bytes": 446328832,
+          "working_set_bytes": 450428928
+        },
+        "host": {
+          "cpu_ms": 7312.5,
+          "pid": 13112,
+          "private_bytes": 249368576,
+          "working_set_bytes": 230469632
+        },
+        "shells": [
+          {
+            "cpu_ms": 546.875,
+            "pid": 19364,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8163328
+          },
+          {
+            "cpu_ms": 812.5,
+            "pid": 5620,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8167424
+          },
+          {
+            "cpu_ms": 703.125,
+            "pid": 25308,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8163328
+          },
+          {
+            "cpu_ms": 515.625,
+            "pid": 7188,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8167424
+          },
+          {
+            "cpu_ms": 546.875,
+            "pid": 21588,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8163328
+          }
+        ]
+      },
+      "disk_first_frame_ms": 3216.0163000000002,
+      "disk_restore_ms": 3937.5679,
+      "disk_restored_processes": {
+        "desktop": {
+          "cpu_ms": 14828.125,
+          "pid": 8084,
+          "private_bytes": 537591808,
+          "working_set_bytes": 552165376
+        },
+        "host": {
+          "cpu_ms": 3484.375,
+          "pid": 23688,
+          "private_bytes": 272093184,
+          "working_set_bytes": 254722048
+        },
+        "shells": [
+          {
+            "cpu_ms": 31.25,
+            "pid": 22708,
+            "private_bytes": 7364608,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 23088,
+            "private_bytes": 7352320,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 8428,
+            "private_bytes": 7352320,
+            "working_set_bytes": 8019968
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 7804,
+            "private_bytes": 6303744,
+            "working_set_bytes": 8007680
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 17212,
+            "private_bytes": 7348224,
+            "working_set_bytes": 8019968
+          }
+        ]
+      },
+      "gpu": {
+        "method": "Sum of per-process engine percentages, mean of two samples",
+        "percent": 0.09656933254501225
+      },
+      "gpu_adapter": "AdapterInfo { name: \"AMD Radeon(TM) Graphics\", vendor: 4098, device: 5686, device_type: IntegratedGpu, driver: \"AMD proprietary driver\", driver_info: \"22.20.14\", backend: Vulkan }",
+      "idle_cpu_percent_one_core": {
+        "desktop": 2.082732048590905,
+        "host": 1.0413660242954526,
+        "shells": 0.0
+      },
+      "idle_processes": {
+        "desktop": {
+          "cpu_ms": 6015.625,
+          "pid": 8084,
+          "private_bytes": 392126464,
+          "working_set_bytes": 408567808
+        },
+        "host": {
+          "cpu_ms": 234.375,
+          "pid": 13112,
+          "private_bytes": 28135424,
+          "working_set_bytes": 17801216
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 19364,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 5620,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 25308,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 7188,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 0.0,
+            "pid": 21588,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8118272
+          }
+        ]
+      },
+      "last_first_frame_ms": 3216.0163000000002,
+      "live_first_frame_ms": 3052.4037000000003,
+      "live_restore_ms": 4207.9439,
+      "output_seconds": 5.9477478999999995,
+      "payload_bytes": 1650000,
+      "payload_bytes_per_second": 277415.9274639062,
+      "sessions": 5,
+      "startup_first_frame_ms": 899.7756,
+      "startup_ms": 1001.6877,
+      "storage": {
+        "archives_bytes": 0,
+        "database_bytes": 308816,
+        "other_bytes": 868,
+        "sessions_bytes": 5420525,
+        "skipped_links": 0,
+        "total_bytes": 5730209
+      }
+    },
+    {
+      "active_cpu_percent_one_core": {
+        "desktop": 59.031220756640046,
+        "host": 121.20379250698156,
+        "shells": 57.19876601031419
+      },
+      "active_processes": {
+        "desktop": {
+          "cpu_ms": 22812.5,
+          "pid": 8084,
+          "private_bytes": 589373440,
+          "working_set_bytes": 580108288
+        },
+        "host": {
+          "cpu_ms": 14968.75,
+          "pid": 5636,
+          "private_bytes": 507621376,
+          "working_set_bytes": 464875520
+        },
+        "shells": [
+          {
+            "cpu_ms": 656.25,
+            "pid": 25196,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8159232
+          },
+          {
+            "cpu_ms": 656.25,
+            "pid": 12508,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8155136
+          },
+          {
+            "cpu_ms": 828.125,
+            "pid": 15744,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8163328
+          },
+          {
+            "cpu_ms": 796.875,
+            "pid": 19284,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8159232
+          },
+          {
+            "cpu_ms": 750.0,
+            "pid": 13272,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8159232
+          },
+          {
+            "cpu_ms": 734.375,
+            "pid": 6684,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8163328
+          },
+          {
+            "cpu_ms": 640.625,
+            "pid": 23204,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8159232
+          },
+          {
+            "cpu_ms": 593.75,
+            "pid": 14116,
+            "private_bytes": 7843840,
+            "working_set_bytes": 8163328
+          },
+          {
+            "cpu_ms": 546.875,
+            "pid": 22688,
+            "private_bytes": 7819264,
+            "working_set_bytes": 8155136
+          },
+          {
+            "cpu_ms": 828.125,
+            "pid": 13716,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8155136
+          }
+        ]
+      },
+      "disk_first_frame_ms": 3198.9508,
+      "disk_restore_ms": 6314.3988,
+      "disk_restored_processes": {
+        "desktop": {
+          "cpu_ms": 30656.25,
+          "pid": 8084,
+          "private_bytes": 686546944,
+          "working_set_bytes": 676900864
+        },
+        "host": {
+          "cpu_ms": 6765.625,
+          "pid": 3440,
+          "private_bytes": 538296320,
+          "working_set_bytes": 493404160
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 23452,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 23432,
+            "private_bytes": 7364608,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 7712,
+            "private_bytes": 7352320,
+            "working_set_bytes": 8019968
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 5620,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 3388,
+            "private_bytes": 7364608,
+            "working_set_bytes": 8028160
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 15404,
+            "private_bytes": 7348224,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 25556,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8019968
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 22432,
+            "private_bytes": 7352320,
+            "working_set_bytes": 8015872
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 20420,
+            "private_bytes": 7372800,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 46.875,
+            "pid": 13564,
+            "private_bytes": 6311936,
+            "working_set_bytes": 8019968
+          }
+        ]
+      },
+      "gpu": {
+        "method": "Sum of per-process engine percentages, mean of two samples",
+        "percent": 0.07482811095373082
+      },
+      "gpu_adapter": "AdapterInfo { name: \"AMD Radeon(TM) Graphics\", vendor: 4098, device: 5686, device_type: IntegratedGpu, driver: \"AMD proprietary driver\", driver_info: \"22.20.14\", backend: Vulkan }",
+      "idle_cpu_percent_one_core": {
+        "desktop": 1.0390935247349147,
+        "host": 0.0,
+        "shells": 0.0
+      },
+      "idle_processes": {
+        "desktop": {
+          "cpu_ms": 15765.625,
+          "pid": 8084,
+          "private_bytes": 421580800,
+          "working_set_bytes": 420818944
+        },
+        "host": {
+          "cpu_ms": 500.0,
+          "pid": 5636,
+          "private_bytes": 52842496,
+          "working_set_bytes": 20463616
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 25196,
+            "private_bytes": 7815168,
+            "working_set_bytes": 8114176
+          },
+          {
+            "cpu_ms": 0.0,
+            "pid": 12508,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8114176
+          },
+          {
+            "cpu_ms": 62.5,
+            "pid": 15744,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 19284,
+            "private_bytes": 7815168,
+            "working_set_bytes": 8114176
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 13272,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8114176
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 6684,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 23204,
+            "private_bytes": 7819264,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 14116,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8122368
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 22688,
+            "private_bytes": 7815168,
+            "working_set_bytes": 8114176
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 13716,
+            "private_bytes": 7815168,
+            "working_set_bytes": 8110080
+          }
+        ]
+      },
+      "last_first_frame_ms": 3198.9508,
+      "live_first_frame_ms": 2494.3478,
+      "live_restore_ms": 5185.7415,
+      "output_seconds": 11.937539,
+      "payload_bytes": 3300000,
+      "payload_bytes_per_second": 276438.887445729,
+      "sessions": 10,
+      "startup_first_frame_ms": 921.9578,
+      "startup_ms": 1045.0074,
+      "storage": {
+        "archives_bytes": 0,
+        "database_bytes": 551896,
+        "other_bytes": 868,
+        "sessions_bytes": 11081764,
+        "skipped_links": 0,
+        "total_bytes": 11634528
+      }
+    },
+    {
+      "active_cpu_percent_one_core": {
+        "desktop": 72.6412234098681,
+        "host": 128.9548323835732,
+        "shells": 57.31325883714364
+      },
+      "active_processes": {
+        "desktop": {
+          "cpu_ms": 49859.375,
+          "pid": 8084,
+          "private_bytes": 883539968,
+          "working_set_bytes": 631345152
+        },
+        "host": {
+          "cpu_ms": 32296.875,
+          "pid": 25832,
+          "private_bytes": 928387072,
+          "working_set_bytes": 580599808
+        },
+        "shells": [
+          {
+            "cpu_ms": 656.25,
+            "pid": 26804,
+            "private_bytes": 7843840,
+            "working_set_bytes": 7479296
+          },
+          {
+            "cpu_ms": 656.25,
+            "pid": 26720,
+            "private_bytes": 7843840,
+            "working_set_bytes": 7479296
+          },
+          {
+            "cpu_ms": 640.625,
+            "pid": 26396,
+            "private_bytes": 7819264,
+            "working_set_bytes": 7475200
+          },
+          {
+            "cpu_ms": 562.5,
+            "pid": 26180,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8171520
+          },
+          {
+            "cpu_ms": 484.375,
+            "pid": 26984,
+            "private_bytes": 7839744,
+            "working_set_bytes": 7471104
+          },
+          {
+            "cpu_ms": 765.625,
+            "pid": 27072,
+            "private_bytes": 7839744,
+            "working_set_bytes": 7479296
+          },
+          {
+            "cpu_ms": 812.5,
+            "pid": 25812,
+            "private_bytes": 7843840,
+            "working_set_bytes": 8048640
+          },
+          {
+            "cpu_ms": 984.375,
+            "pid": 26628,
+            "private_bytes": 6782976,
+            "working_set_bytes": 7454720
+          },
+          {
+            "cpu_ms": 906.25,
+            "pid": 25996,
+            "private_bytes": 7827456,
+            "working_set_bytes": 7471104
+          },
+          {
+            "cpu_ms": 531.25,
+            "pid": 27160,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8048640
+          },
+          {
+            "cpu_ms": 546.875,
+            "pid": 27256,
+            "private_bytes": 7835648,
+            "working_set_bytes": 7475200
+          },
+          {
+            "cpu_ms": 734.375,
+            "pid": 26324,
+            "private_bytes": 7831552,
+            "working_set_bytes": 7602176
+          },
+          {
+            "cpu_ms": 578.125,
+            "pid": 25764,
+            "private_bytes": 7839744,
+            "working_set_bytes": 7479296
+          },
+          {
+            "cpu_ms": 796.875,
+            "pid": 26244,
+            "private_bytes": 7839744,
+            "working_set_bytes": 7483392
+          },
+          {
+            "cpu_ms": 546.875,
+            "pid": 11052,
+            "private_bytes": 7823360,
+            "working_set_bytes": 7471104
+          },
+          {
+            "cpu_ms": 687.5,
+            "pid": 3344,
+            "private_bytes": 7843840,
+            "working_set_bytes": 7483392
+          },
+          {
+            "cpu_ms": 703.125,
+            "pid": 26488,
+            "private_bytes": 7847936,
+            "working_set_bytes": 7475200
+          },
+          {
+            "cpu_ms": 921.875,
+            "pid": 26572,
+            "private_bytes": 7839744,
+            "working_set_bytes": 7479296
+          },
+          {
+            "cpu_ms": 671.875,
+            "pid": 26900,
+            "private_bytes": 7835648,
+            "working_set_bytes": 7483392
+          },
+          {
+            "cpu_ms": 687.5,
+            "pid": 25776,
+            "private_bytes": 7831552,
+            "working_set_bytes": 7475200
+          }
+        ]
+      },
+      "disk_first_frame_ms": 4570.4317,
+      "disk_restore_ms": 12774.856,
+      "disk_restored_processes": {
+        "desktop": {
+          "cpu_ms": 65343.75,
+          "pid": 8084,
+          "private_bytes": 870711296,
+          "working_set_bytes": 720855040
+        },
+        "host": {
+          "cpu_ms": 14421.875,
+          "pid": 3060,
+          "private_bytes": 1059627008,
+          "working_set_bytes": 962703360
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 27012,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8036352
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 4316,
+            "private_bytes": 7376896,
+            "working_set_bytes": 8040448
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27328,
+            "private_bytes": 7368704,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 25168,
+            "private_bytes": 7372800,
+            "working_set_bytes": 8036352
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27392,
+            "private_bytes": 7376896,
+            "working_set_bytes": 8044544
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 12508,
+            "private_bytes": 7352320,
+            "working_set_bytes": 8028160
+          },
+          {
+            "cpu_ms": 0.0,
+            "pid": 26120,
+            "private_bytes": 7368704,
+            "working_set_bytes": 8040448
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26472,
+            "private_bytes": 7368704,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 27204,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8028160
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27140,
+            "private_bytes": 7348224,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 2296,
+            "private_bytes": 7380992,
+            "working_set_bytes": 8044544
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 20768,
+            "private_bytes": 7364608,
+            "working_set_bytes": 8036352
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26476,
+            "private_bytes": 7348224,
+            "working_set_bytes": 8019968
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26836,
+            "private_bytes": 6320128,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27620,
+            "private_bytes": 7360512,
+            "working_set_bytes": 8028160
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26308,
+            "private_bytes": 6324224,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26864,
+            "private_bytes": 7364608,
+            "working_set_bytes": 8032256
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26736,
+            "private_bytes": 7372800,
+            "working_set_bytes": 8036352
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27156,
+            "private_bytes": 6307840,
+            "working_set_bytes": 8024064
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26852,
+            "private_bytes": 7368704,
+            "working_set_bytes": 8044544
+          }
+        ]
+      },
+      "gpu": {
+        "method": "Sum of per-process engine percentages, mean of two samples",
+        "percent": 0.08200106287435939
+      },
+      "gpu_adapter": "AdapterInfo { name: \"AMD Radeon(TM) Graphics\", vendor: 4098, device: 5686, device_type: IntegratedGpu, driver: \"AMD proprietary driver\", driver_info: \"22.20.14\", backend: Vulkan }",
+      "idle_cpu_percent_one_core": {
+        "desktop": 0.5192905211948634,
+        "host": 3.6350336483640437,
+        "shells": 0.0
+      },
+      "idle_processes": {
+        "desktop": {
+          "cpu_ms": 32828.125,
+          "pid": 8084,
+          "private_bytes": 348848128,
+          "working_set_bytes": 322617344
+        },
+        "host": {
+          "cpu_ms": 2062.5,
+          "pid": 25832,
+          "private_bytes": 103714816,
+          "working_set_bytes": 27680768
+        },
+        "shells": [
+          {
+            "cpu_ms": 15.625,
+            "pid": 26804,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8138752
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26720,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8134656
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26396,
+            "private_bytes": 7811072,
+            "working_set_bytes": 8122368
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26180,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8138752
+          },
+          {
+            "cpu_ms": 46.875,
+            "pid": 26984,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27072,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8134656
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 25812,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8134656
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 26628,
+            "private_bytes": 6782976,
+            "working_set_bytes": 8118272
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 25996,
+            "private_bytes": 7819264,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27160,
+            "private_bytes": 7835648,
+            "working_set_bytes": 8138752
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 27256,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8130560
+          },
+          {
+            "cpu_ms": 0.0,
+            "pid": 26324,
+            "private_bytes": 7823360,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 25764,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8134656
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 26244,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8138752
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 11052,
+            "private_bytes": 7815168,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 3344,
+            "private_bytes": 7839744,
+            "working_set_bytes": 8142848
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 26488,
+            "private_bytes": 7843840,
+            "working_set_bytes": 8126464
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 26572,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8134656
+          },
+          {
+            "cpu_ms": 31.25,
+            "pid": 26900,
+            "private_bytes": 7831552,
+            "working_set_bytes": 8142848
+          },
+          {
+            "cpu_ms": 15.625,
+            "pid": 25776,
+            "private_bytes": 7827456,
+            "working_set_bytes": 8134656
+          }
+        ]
+      },
+      "last_first_frame_ms": 4570.4317,
+      "live_first_frame_ms": 4282.4204,
+      "live_restore_ms": 11931.8128,
+      "output_seconds": 23.4457092,
+      "payload_bytes": 6600000,
+      "payload_bytes_per_second": 281501.40154429624,
+      "sessions": 20,
+      "startup_first_frame_ms": 2817.5420999999997,
+      "startup_ms": 3068.0879999999997,
+      "storage": {
+        "archives_bytes": 0,
+        "database_bytes": 1194616,
+        "other_bytes": 868,
+        "sessions_bytes": 22592783,
+        "skipped_links": 0,
+        "total_bytes": 23788267
+      }
+    }
+  ],
+  "workload": "CMD, 1000x650 logical pixel viewport with default font/layout, 5000 lines x 64 ASCII characters plus CRLF per session; one active hidden GPU surface; inactive sessions receive projections; 3-second idle sample"
+}

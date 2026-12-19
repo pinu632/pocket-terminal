@@ -1,0 +1,35 @@
+{
+  "default": "PowerShell",
+  "profiles": [
+    {
+      "name": "PowerShell",
+      "executable": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": ["-NoLogo", "-NoProfile"]
+    },
+    {
+      "name": "CMD",
+      "executable": "C:\\Windows\\System32\\cmd.exe",
+      "args": ["/D"]
+    },
+    {
+      "name": "Git Bash",
+      "executable": "C:\\Program Files\\Git\\bin\\bash.exe",
+      "args": ["--login", "-i"],
+      "environment": { "CHERE_INVOKING": "1" }
+    },
+    {
+      "name": "WSL",
+      "executable": "C:\\Windows\\System32\\wsl.exe",
+      "args": [],
+      "directory": "~",
+      "wsl": true
+    },
+    {
+      "name": "Custom PowerShell",
+      "executable": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "args": ["-NoLogo"],
+      "directory": "C:\\",
+      "environment": { "POCKET_TERMINAL": "1" }
+    }
+  ]
+}

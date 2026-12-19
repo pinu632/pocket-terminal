@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="borderGrad" x1="32" y1="28" x2="224" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFA42D"/>
+      <stop offset="1" stop-color="#E45A0A"/>
+    </linearGradient>
+    <linearGradient id="glyphGrad" x1="60" y1="70" x2="180" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFAB34"/>
+      <stop offset="1" stop-color="#FF6A00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal body -->
+  <rect x="18" y="34" width="220" height="172" rx="22" fill="#241B22" stroke="url(#borderGrad)" stroke-width="6"/>
+
+  <!-- Title bar divider -->
+  <line x1="21" y1="77" x2="235" y2="77" stroke="url(#borderGrad)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Window dots -->
+  <circle cx="39" cy="58" r="6" fill="#F6B55E"/>
+  <circle cx="53" cy="58" r="6" fill="#F6B55E"/>
+
+  <!-- Prompt > -->
+  <path d="M76 110 L112 144 L76 178" stroke="url(#glyphGrad)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cursor underscore -->
+  <line x1="150" y1="172" x2="198" y2="172" stroke="url(#glyphGrad)" stroke-width="14" stroke-linecap="round"/>
+</svg>

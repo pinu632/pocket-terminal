@@ -1,0 +1,23 @@
+[package]
+name = "pocket-terminal-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alacritty_terminal = { version = "0.26", features = ["serde"] }
+portable-pty = "0.9"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+crc32fast = "1"
+flate2 = "1"
+base64 = "0.22"
+pocket-terminal-protocol = { path = "../protocol" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console"] }
+
+[dev-dependencies]
+winit = "0.30"

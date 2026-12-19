@@ -1,0 +1,59 @@
+# Rust build output (including workspace crates and alternate build targets).
+target/
+
+# Generated installers and release bundles. Publish these as GitHub Releases.
+/dist/
+*.exe
+*.dll
+*.pdb
+*.msi
+
+# Local editor and assistant settings.
+/.vscode/
+/.idea/
+/.codex/
+/.agents/
+*.rs.bk
+*.swp
+*.swo
+*~
+
+# Environment variables, credentials, and private keys.
+.env
+.env.*
+!.env.example
+!.env.sample
+/.aws/
+/.ssh/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Runtime data: shell history, saved requests, workspace paths, and databases.
+/data/
+/sessions/
+/archives/
+/exports/
+/logs/
+/settings.json
+/profiles.json
+/api-client.json
+/workspace.json
+/host.lock
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.temp
+
+# OS metadata and local scratch files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+/a.txt
+
+# Cargo.lock is intentionally tracked: this workspace ships applications.
